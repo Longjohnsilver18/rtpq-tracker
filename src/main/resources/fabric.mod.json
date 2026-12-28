@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "rtpfinder",
+  "version": "1.0.0",
+  "name": "RTP Finder",
+  "environment": "client",
+  "entrypoints": { "client": ["de.rtpfinder.RtpFinder"] },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
